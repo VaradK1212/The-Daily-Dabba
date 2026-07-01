@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Daily Dabba — Home-Style Meals, Delivered</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo">
+      <span class="logo-mark">🍱</span>
+      <span class="logo-text">The Daily Dabba</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#menu">Menu</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        <span class="cart-icon">🍱</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <p class="eyebrow">Tiffin, the way your mother packs it</p>
+    <h1>One dabba a day.<br>Home-cooked, still warm.</h1>
+    <p class="hero-sub">We fill steel tiffins the same way a dabbawala would — fresh, portioned, and on your doorstep before you're hungry enough to mind.</p>
+    <div class="hero-cta">
+      <a href="#menu" class="btn btn-primary">See today's menu</a>
+      <a href="#how" class="btn btn-ghost">How delivery works</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>4,200+</strong><span>dabbas out daily</span></div>
+      <div><strong>18 min</strong><span>average packing time</span></div>
+      <div><strong>0</strong><span>preservatives, ever</span></div>
+    </div>
+  </div>
+
+  <div class="hero-visual" aria-hidden="true">
+    <div class="tiffin-tower">
+      <div class="tier t4"></div>
+      <div class="tier t3"></div>
+      <div class="tier t2"></div>
+      <div class="tier t1"></div>
+      <div class="tiffin-handle"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu-section" id="menu">
+  <div class="section-head">
+    <p class="eyebrow">Today's dabba</p>
+    <h2>Pick a tier, fill your box</h2>
+    <p class="section-sub">Every real tiffin carrier stacks its courses in tiers. Ours works the same way — choose a tier to filter the menu below.</p>
+  </div>
+
+  <div class="menu-layout">
+    <!-- Tier stack filter -->
+    <div class="tier-stack" id="tierStack" role="tablist" aria-label="Menu categories">
+      <button class="tier-btn active" data-category="all" role="tab" aria-selected="true">
+        <span class="tier-num">All</span>
+        <span class="tier-label">Full Dabba</span>
+      </button>
+      <button class="tier-btn" data-category="breakfast" role="tab" aria-selected="false">
+        <span class="tier-num">01</span>
+        <span class="tier-label">Breakfast</span>
+      </button>
+      <button class="tier-btn" data-category="lunch" role="tab" aria-selected="false">
+        <span class="tier-num">02</span>
+        <span class="tier-label">Lunch</span>
+      </button>
+      <button class="tier-btn" data-category="dinner" role="tab" aria-selected="false">
+        <span class="tier-num">03</span>
+        <span class="tier-label">Dinner</span>
+      </button>
+      <button class="tier-btn" data-category="snacks" role="tab" aria-selected="false">
+        <span class="tier-num">04</span>
+        <span class="tier-label">Snacks</span>
+      </button>
+    </div>
+
+    <!-- Dish grid (populated by JS) -->
+    <div class="dish-grid" id="dishGrid"></div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="how-section" id="how">
+  <div class="section-head">
+    <p class="eyebrow">Three steps</p>
+    <h2>From our kitchen to your table</h2>
+  </div>
+  <div class="how-steps">
+    <div class="how-step">
+      <span class="how-icon">🥘</span>
+      <h3>Cooked fresh</h3>
+      <p>Every dish is made the same morning it's delivered — nothing frozen, nothing reheated twice.</p>
+    </div>
+    <div class="how-step">
+      <span class="how-icon">🍱</span>
+      <h3>Packed in tiers</h3>
+      <p>Rice, curry, and sides sit in separate steel tiers so nothing turns soggy in transit.</p>
+    </div>
+    <div class="how-step">
+      <span class="how-icon">🛵</span>
+      <h3>Delivered on time</h3>
+      <p>Our riders follow the same fixed routes a dabbawala would, so your dabba is never late.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact-section" id="contact">
+  <div class="contact-layout">
+    <div class="contact-copy">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Custom orders, catering, or just a question</h2>
+      <p class="section-sub">Tell us what you need — a standing lunch subscription, a catering tray for twelve, or feedback on today's dabba. We read every message.</p>
+      <ul class="contact-info">
+        <li><span>📍</span> Kitchen open 7am – 9pm, daily</li>
+        <li><span>✉️</span> hello@dailydabba.example</li>
+        <li><span>📞</span> +91 98765 43210</li>
+      </ul>
+    </div>
+
+    <form class="contact-form" id="contactForm" novalidate>
+      <div class="form-row">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" placeholder="Asha Rao">
+        <span class="error-msg" id="nameError"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="asha@example.com">
+        <span class="error-msg" id="emailError"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" placeholder="98765 43210">
+        <span class="error-msg" id="phoneError"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us what you're after..."></textarea>
+        <span class="error-msg" id="messageError"></span>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-full">Send message</button>
+      <p class="form-success" id="formSuccess">Message sent — we'll get back to you within a day.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <p>&copy; 2026 The Daily Dabba. Packed with care, delivered on time.</p>
+</footer>
+
+<!-- ============ CART PANEL ============ -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Your cart">
+  <div class="cart-header">
+    <h3>Your dabba</h3>
+    <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Your tiffin is empty. Add a dish from the menu.</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <span id="cartTotal">₹0</span>
+    </div>
+    <button class="btn btn-primary btn-full" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
